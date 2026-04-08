@@ -19,6 +19,7 @@
 - 🎓 Currently studying **Computer Science & Engineering**
 - 🌱 Currently learning **React.js**
 - ⚡ Doing **#100DaysOfWebDev** challenge publicly on LinkedIn
+- **https://www.linkedin.com/in/webdev-abdus-sattar/**
 - 🔭 Building projects with **React + Tailwind CSS + JavaScript**
 - 💬 Ask me about **HTML, CSS, JavaScript, React, Tailwind**
 - 📫 Reach me at **webdev.abdus.sattar@gmail.com**
