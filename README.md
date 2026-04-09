@@ -27,8 +27,7 @@
   </td>
   <td valign="right" align="left" width="30%">
    
-![WhatsApp Image 2026-04-08 at 4 22 53 PM](https://github.com/user-attachments/assets/6778b781-e494-4ffd-b8e5-b33e4a25b487)
-
+![about me](https://github.com/user-attachments/assets/c49c7f73-263f-4ab9-8eff-659a6a082301)
 
   </td>
   </tr>
