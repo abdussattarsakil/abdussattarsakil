@@ -62,32 +62,9 @@
 
 ---
 
-<table align="center" style="background-color:#ebfcfc; border-radius:12px; padding:12px;">
-  <tr>
-    <td style="padding:6px;">
-      <img 
-        src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=nillworks&layout=compact&theme=vision-friendly-dark&bg_color=2d2d2d&title_color=c56a90&text_color=ffffff" 
-        width="420"
-        height="170"
-        style="border-radius:8px;"
-      />
-    </td>
-    <td style="padding:6px;">
-      <img 
-        src="https://github-readme-streak-stats-eight.vercel.app/?user=nillworks&background=2d2d2d&fire=ffeb95&ring=ffeb95&sideNums=ffffff&sideLabels=ffffff&dates=c56a90&currStreakNum=ffffff" 
-        width="420"
-        height="175"
-        style="border-radius:8px;"
-      />
-    </td>
-  </tr>
-</table>
-
-
-
-<!-- <p align="center">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=abdussattarsakil&theme=tokyonight&hide_border=true" width="55%"/>
-</p> -->
+</p>
 
 ---
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=0E75B6&width=600&lines=Thanks+for+visiting+my+profile!;Feel+free+to+explore+my+projects!;Let's+connect+and+build+together!)](https://git.io/typing-svg)
