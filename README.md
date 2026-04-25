@@ -10,25 +10,21 @@
 
 ---
 
-<table>
+<table align="center">
   <tr>
-    <td valign="top" width="70%">
+    <td valign="top" align="center" >
 
 ## 👨‍💻 About Me
 
-- 🎓 Currently studying **Computer Science & Engineering**
-- 🌱 Currently learning **React.js**
-- ⚡ Doing **#100DaysOfWebDev** challenge publicly on LinkedIn
-- **https://www.linkedin.com/in/webdev-abdus-sattar/**
-- 🔭 Building projects with **React + Tailwind CSS + JavaScript**
-- 💬 Ask me about **HTML, CSS, JavaScript, React, Tailwind**
-- 📫 Reach me at **webdev.abdus.sattar@gmail.com**
-- 📞 **01733643675**
-  </td>
-  <td valign="right" align="left" width="30%">
-   
-![about me](https://github.com/user-attachments/assets/c49c7f73-263f-4ab9-8eff-659a6a082301)
-
+ 🎓 Currently studying **Computer Science & Engineering**
+ </br>
+ 🌱 Currently learning **React.js**  </br>
+ ⚡ Doing **#100DaysOfWebDev** challenge publicly on LinkedIn  </br>
+ **https://www.linkedin.com/in/webdev-abdus-sattar/**   </br>
+ 🔭 Building projects with **React + Tailwind CSS + JavaScript**      </br>
+ 💬 Ask me about **HTML, CSS, JavaScript, React, Tailwind**       </br>
+ 📫 Reach me at **webdev.abdus.sattar@gmail.com**       </br>
+ 📞 **01733643675**      </br>
   </td>
   </tr>
 </table>
